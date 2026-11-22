@@ -1,6 +1,6 @@
-<img src="images/kpark.jpg" alt="K" width="160" align="right" />
-
 ## 안녕하세요
+
+<img src="images/kpark.jpg" alt="K" width="160" align="right" />
 
 임베디드 펌웨어 개발자 K 입니다.
 
