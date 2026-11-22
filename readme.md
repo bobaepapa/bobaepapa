@@ -20,3 +20,7 @@
 
 - [Uarty](https://bobaepapa.github.io/support/uarty/): Mac용 UART / 시리얼 터미널
 - [SpeedCalc](https://bobaepapa.github.io/support/speedcalc/): Mac용 수식 계산기
+
+### 개인 홈페이지
+
+- [bobaepapa.com](https://bobaepapa.com): 보배아빠 가족의 영상 앨범과 일기

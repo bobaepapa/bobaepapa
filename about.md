@@ -42,9 +42,15 @@
 - [Uarty](https://bobaepapa.github.io/support/uarty/): Mac용 UART / 시리얼 터미널
 - [SpeedCalc](https://bobaepapa.github.io/support/speedcalc/): Mac용 수식 계산기
 
+## 개인 홈페이지
+
+[bobaepapa.com](https://bobaepapa.com) 은 두 아이가 자라는 모습과 가족여행·일상을 담은 홈페이지입니다.
+[YouTube 채널](https://www.youtube.com/@bobaepapa)에 올린 영상 앨범과, 영상 뒤에 남겨 둔 아빠의 일기를 모아 두었습니다.
+
 ## 연락
 
 - 이메일: [bobaepapa@gmail.com](mailto:bobaepapa@gmail.com)
 - GitHub: [@bobaepapa](https://github.com/bobaepapa)
+- 홈페이지: [bobaepapa.com](https://bobaepapa.com)
 
 [← 프로필로 돌아가기](readme.md)
