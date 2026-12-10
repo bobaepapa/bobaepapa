@@ -1,6 +1,6 @@
 # 소개
 
-<img src="images/bobaepapa.png" alt="보배아빠 캐릭터" width="200" />
+<img src="images/kpark.jpg" alt="K" width="200" />
 
 **K** · 임베디드 펌웨어 개발자
 

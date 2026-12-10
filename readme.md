@@ -1,6 +1,6 @@
 ## 안녕하세요
 
-<img src="images/kpark.jpg" alt="K" width="160" align="right" />
+<img src="images/bobaepapa.png" alt="보배아빠 캐릭터" width="160" align="right" />
 
 임베디드 펌웨어 개발자 K 입니다.
 
